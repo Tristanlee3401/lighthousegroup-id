@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lighthouse Group</title>
+        <meta name="description" content="Lighthouse Group — grup usaha yang menaungi unit bisnis di Indonesia.">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+                rel="stylesheet">
+
+        <!-- Tailwind via CDN — single file for now. When this grows past one page,
+     swap this for the Tailwind CLI build already scaffolded in package.json / src/input.css -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+                tailwind.config = {
+                        darkMode: 'class',
+                        theme: {
+                                extend: {
+                                        fontFamily: {
+                                                sans: ['Inter', 'system-ui', 'sans-serif'],
+                                                display: ['Space Grotesk', 'sans-serif'],
+                                                mono: ['JetBrains Mono', 'monospace'],
+                                        }
+                                }
+                        }
+                }
+        </script>
+
+        <style>
+                html {
+                        scroll-behavior: smooth;
+                }
+
+                ::selection {
+                        background: #000000;
+                        color: #ffffff;
+                }
+
+                .dark ::selection {
+                        background: #ffffff;
+                        color: #000000;
+                }
+        </style>
+</head>
+
+<body class="font-sans bg-white dark:bg-black text-black dark:text-white">
+        <nav class="fixed top-0 left-0 w-full z-50 border-b border-black dark:border-white bg-white dark:bg-black">
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+                        <a href="#" class="font-display font-semibold text-base">Lighthouse Group</a>
+
+                        <ul class="flex flex-wrap gap-4 sm:gap-6 text-sm">
+                                <li><a href="#tentang" class="hover:opacity-60">Tentang</a></li>
+                                <li><a href="#unit-bisnis" class="hover:opacity-60">Unit Bisnis</a></li>
+                                <li><a href="#kontak" class="hover:opacity-60">Kontak</a></li>
+                        </ul>
+
+                        <button id="themeToggle"
+                                class="border border-black dark:border-white px-3 py-1 text-xs hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-colors">
+                        </button>
+                </div>
+        </nav>
+
+        <main class="max-w-5xl mx-auto px-4 sm:px-6">
+                <header class="pt-32 pb-16 sm:pt-36 sm:pb-20">
+                        <h1
+                                class="font-display font-bold text-[clamp(2rem,6vw,3.5rem)] leading-[1.1] max-w-[18ch] mb-6">
+                                Arah yang jelas, untuk setiap unit bisnis yang kami naungi.
+                        </h1>
+                        <p class="text-black/60 dark:text-white/60 max-w-[42ch] mb-8">
+                                Lighthouse Group menaungi unit usaha di sektor maritim, properti, energi, dan
+                                perdagangan — dengan tata kelola yang sama disiplinnya di setiap lini.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                                <a href="#unit-bisnis"
+                                        class="bg-black text-white dark:bg-white dark:text-black px-6 py-3 text-sm font-medium hover:opacity-80 transition-opacity">
+                                        Lihat Unit Bisnis
+                                </a>
+                                <a href="#tentang"
+                                        class="border border-black dark:border-white px-6 py-3 text-sm font-medium hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-colors">
+                                        Tentang Kami
+                                </a>
+                        </div>
+                </header>
+
+                <hr class="border-black/10 dark:border-white/10">
+
+                <section id="tentang" class="py-16 sm:py-20">
+                        <div class="grid md:grid-cols-2 gap-10">
+                                <div>
+                                        <span
+                                                class="block text-xs uppercase tracking-wide text-black/50 dark:text-white/50 mb-3">Tentang
+                                                Lighthouse Group</span>
+                                        <h2 class="font-display font-semibold text-2xl sm:text-3xl mb-4">Berdiri di
+                                                titik yang tepat, memandu ke arah yang benar.</h2>
+                                        <p class="text-black/60 dark:text-white/60">
+                                                Placeholder — ganti dengan narasi singkat tentang sejarah, filosofi, dan
+                                                cara Lighthouse Group mengelola unit-unit usahanya. Fokus pada satu
+                                                gagasan inti: bagaimana grup ini memberi arah (governance, modal,
+                                                standar operasi) tanpa mengambil alih jalannya tiap unit bisnis.
+                                        </p>
+                                </div>
+                                <div class="grid grid-cols-2 gap-6">
+                                        <div class="border-l-2 border-black dark:border-white pl-4">
+                                                <div class="font-display font-bold text-2xl sm:text-3xl">4</div>
+                                                <div class="text-xs text-black/50 dark:text-white/50">Unit Bisnis Inti
+                                                </div>
+                                        </div>
+                                        <div class="border-l-2 border-black dark:border-white pl-4">
+                                                <div class="font-display font-bold text-2xl sm:text-3xl">12+</div>
+                                                <div class="text-xs text-black/50 dark:text-white/50">Tahun Beroperasi
+                                                </div>
+                                        </div>
+                                        <div class="border-l-2 border-black dark:border-white pl-4">
+                                                <div class="font-display font-bold text-2xl sm:text-3xl">6</div>
+                                                <div class="text-xs text-black/50 dark:text-white/50">Kota di Indonesia
+                                                </div>
+                                        </div>
+                                        <div class="border-l-2 border-black dark:border-white pl-4">
+                                                <div class="font-display font-bold text-2xl sm:text-3xl">200+</div>
+                                                <div class="text-xs text-black/50 dark:text-white/50">Tenaga Kerja</div>
+                                        </div>
+                                </div>
+                        </div>
+                </section>
+
+                <hr class="border-black/10 dark:border-white/10">
+
+                <section id="unit-bisnis" class="py-16 sm:py-20">
+                        <div class="max-w-md mb-10">
+                                <span
+                                        class="block text-xs uppercase tracking-wide text-black/50 dark:text-white/50 mb-3">Unit
+                                        Bisnis</span>
+                                <h2 class="font-display font-semibold text-2xl sm:text-3xl">Empat lini, satu standar.
+                                </h2>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                                <div
+                                        class="border border-black/10 dark:border-white/10 hover:border-black dark:hover:border-white p-6 transition-colors">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.6" class="mb-4">
+                                                <path d="M3 17h18M5 17V9l7-4 7 4v8M9 17v-4h6v4" />
+                                        </svg>
+                                        <h3 class="font-medium mb-2">Maritim &amp; Logistik</h3>
+                                        <p class="text-sm text-black/60 dark:text-white/60">Placeholder — deskripsi
+                                                singkat unit usaha pelayaran, pergudangan, atau distribusi.</p>
+                                </div>
+
+                                <div
+                                        class="border border-black/10 dark:border-white/10 hover:border-black dark:hover:border-white p-6 transition-colors">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.6" class="mb-4">
+                                                <path d="M4 21V9l8-6 8 6v12M9 21v-6h6v6" />
+                                        </svg>
+                                        <h3 class="font-medium mb-2">Properti &amp; Infrastruktur</h3>
+                                        <p class="text-sm text-black/60 dark:text-white/60">Placeholder — deskripsi
+                                                singkat unit usaha properti, kawasan, atau proyek infrastruktur.</p>
+                                </div>
+
+                                <div
+                                        class="border border-black/10 dark:border-white/10 hover:border-black dark:hover:border-white p-6 transition-colors">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.6" class="mb-4">
+                                                <path d="M13 2 L4 14h6l-1 8 9-12h-6l1-8z" />
+                                        </svg>
+                                        <h3 class="font-medium mb-2">Energi</h3>
+                                        <p class="text-sm text-black/60 dark:text-white/60">Placeholder — deskripsi
+                                                singkat unit usaha energi, kelistrikan, atau energi terbarukan.</p>
+                                </div>
+
+                                <div
+                                        class="border border-black/10 dark:border-white/10 hover:border-black dark:hover:border-white p-6 transition-colors">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="1.6" class="mb-4">
+                                                <circle cx="12" cy="12" r="9" />
+                                                <path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z" />
+                                        </svg>
+                                        <h3 class="font-medium mb-2">Perdagangan</h3>
+                                        <p class="text-sm text-black/60 dark:text-white/60">Placeholder — deskripsi
+                                                singkat unit usaha trading, ekspor-impor, atau komoditas.</p>
+                                </div>
+
+                        </div>
+                </section>
+
+                <div class="border-y border-black/10 dark:border-white/10 py-8">
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 font-mono">
+                                <div>
+                                        <div class="text-xl sm:text-2xl font-bold">2026</div>
+                                        <div class="text-xs text-black/50 dark:text-white/50">Didirikan</div>
+                                </div>
+                                <div>
+                                        <div class="text-xl sm:text-2xl font-bold">Rp 0T</div>
+                                        <div class="text-xs text-black/50 dark:text-white/50">Aset Kelola (placeholder)
+                                        </div>
+                                </div>
+                                <div>
+                                        <div class="text-xl sm:text-2xl font-bold">4</div>
+                                        <div class="text-xs text-black/50 dark:text-white/50">Kota Operasi</div>
+                                </div>
+                                <div>
+                                        <div class="text-xl sm:text-2xl font-bold">2</div>
+                                        <div class="text-xs text-black/50 dark:text-white/50">Unit Bisnis</div>
+                                </div>
+                        </div>
+                </div>
+
+                <section id="kontak" class="py-16 sm:py-20">
+                        <div class="grid md:grid-cols-2 gap-10">
+                                <div>
+                                        <span
+                                                class="block text-xs uppercase tracking-wide text-black/50 dark:text-white/50 mb-3">Kontak</span>
+                                        <h2 class="font-display font-semibold text-2xl sm:text-3xl mb-6">Bicara dengan
+                                                kami.</h2>
+                                        <dl class="space-y-4">
+                                                <div>
+                                                        <dt
+                                                                class="text-xs uppercase tracking-wide text-black/50 dark:text-white/50">
+                                                                Kantor Pusat</dt>
+                                                        <dd class="mt-1">Batam, Indonesia</dd>
+                                                </div>
+                                                <div>
+                                                        <dt
+                                                                class="text-xs uppercase tracking-wide text-black/50 dark:text-white/50">
+                                                                Email</dt>
+                                                        <dd class="mt-1">info@lighthousegroup.id</dd>
+                                                </div>
+                                                <div>
+                                                        <dt
+                                                                class="text-xs uppercase tracking-wide text-black/50 dark:text-white/50">
+                                                                Telepon</dt>
+                                                        <dd class="mt-1">+62 831-7231-5501</dd>
+                                                </div>
+                                        </dl>
+                                </div>
+
+                                <form class="space-y-4" onsubmit="return false;">
+                                        <div>
+                                                <label for="name"
+                                                        class="block text-xs text-black/60 dark:text-white/60 mb-1">Nama</label>
+                                                <input id="name" type="text" placeholder="Nama lengkap"
+                                                        class="w-full bg-transparent border border-black/20 dark:border-white/20 px-3 py-2 text-sm focus:outline-none focus:border-black dark:focus:border-white">
+                                        </div>
+                                        <div>
+                                                <label for="email"
+                                                        class="block text-xs text-black/60 dark:text-white/60 mb-1">Email</label>
+                                                <input id="email" type="email" placeholder="nama@perusahaan.com"
+                                                        class="w-full bg-transparent border border-black/20 dark:border-white/20 px-3 py-2 text-sm focus:outline-none focus:border-black dark:focus:border-white">
+                                        </div>
+                                        <div>
+                                                <label for="message"
+                                                        class="block text-xs text-black/60 dark:text-white/60 mb-1">Pesan</label>
+                                                <textarea id="message" placeholder="Ceritakan kebutuhan Anda" rows="4"
+                                                        class="w-full bg-transparent border border-black/20 dark:border-white/20 px-3 py-2 text-sm focus:outline-none focus:border-black dark:focus:border-white resize-y"></textarea>
+                                        </div>
+                                        <button type="submit"
+                                                class="bg-black text-white dark:bg-white dark:text-black px-6 py-3 text-sm font-medium hover:opacity-80 transition-opacity">
+                                                Kirim Pesan
+                                        </button>
+                                </form>
+                        </div>
+                </section>
+
+        </main>
+
+        <footer class="border-t border-black/10 dark:border-white/10 py-8">
+                <p class="text-center text-xs text-black/50 dark:text-white/50 font-mono">
+                        &copy; <span id="year"></span> Lighthouse Group. All rights reserved.
+                </p>
+        </footer>
+
+        <script>
+                document.getElementById('year').textContent = new Date().getFullYear();
+
+                const html = document.documentElement;
+                const button = document.getElementById('themeToggle');
+
+                function setButtonLabel() {
+                        button.textContent = html.classList.contains('dark') ? 'Light' : 'Dark';
+                }
+                setButtonLabel();
+
+                button.addEventListener('click', () => {
+                        html.classList.toggle('dark');
+                        localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+                        setButtonLabel();
+                });
+        </script>
+
+</body>
+
+</html>
